@@ -41,7 +41,8 @@
 	{ "date": "2026-10-25", "type": "kilo", "title": "Kilo Ölçümü", "value": 2580, "unit": "gr" },
     { "date": "2026-10-10", "type": "ameliyat", "title": "Kısırlaştırma" },
 	{ "date": "2026-11-09", "type": "kilo", "title": "Kilo Ölçümü", "value": 2850, "unit": "gr" },
-	{ "date": "2026-11-30", "type": "kilo", "title": "Kilo Ölçümü", "value": 2950, "unit": "gr" }
+	{ "date": "2026-11-30", "type": "kilo", "title": "Kilo Ölçümü", "value": 2950, "unit": "gr" },
+	{ "date": "2026-12-25", "type": "kilo", "title": "Kilo Ölçümü", "value": 3000, "unit": "gr" }
   ],
   "reminderIntervals": {
     "asi": { "months": 24, "label": "Karma Aşı Tekrarı", "titleMatch": "karma", "icon": "💉" },
